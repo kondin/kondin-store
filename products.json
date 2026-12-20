@@ -1,0 +1,296 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15",
+    "category": 0,
+    "price": 62999,
+    "spec": [
+      "128 ГБ",
+      "6.1″ OLED",
+      "A16 Bionic"
+    ],
+    "photo": "https://www.dateks.lv/images/pic/2400/2400/039/2251.jpg",
+    "source": "https://www.dateks.lv/cenas/viedtalruni/1385684-apple-iphone-15-128gb-blue",
+    "offer": "https://www.dns-shop.ru/product/00eb38374882ed20/61-smartfon-apple-iphone-15-128-gb-cernyj/?from=gmc"
+  },
+  {
+    "id": 2,
+    "name": "iPhone 16",
+    "category": 0,
+    "price": 60990,
+    "spec": [
+      "128 ГБ",
+      "6.1″ OLED",
+      "A18"
+    ],
+    "photo": "https://www.omenagroup.fi/tuotekuvat/1200x1200/apple_iphone16_white-01.png",
+    "source": "https://www.omenagroup.fi/product/2746/apple-iphone-16-128gt-valkoinen",
+    "offer": "https://quke.ru/shop/smartfony/apple/model-iphone-16"
+  },
+  {
+    "id": 3,
+    "name": "Xiaomi 14T",
+    "category": 0,
+    "price": 34990,
+    "spec": [
+      "256 ГБ",
+      "6.67″ AMOLED",
+      "Dimensity 8300-Ultra"
+    ],
+    "photo": "https://lowcostmobile.com/cdn/shop/files/xiaomi-14t-bleu-titane-back-front_1200x1200.webp?v=1764381899",
+    "source": "https://lowcostmobile.com/products/xiaomi-14t-double-sim-esim-leica-50-megapixels",
+    "offer": "https://technolider24.ru/catalog/xiaomi-14t-256gb-seryy/"
+  },
+  {
+    "id": 4,
+    "name": "POCO X7 Pro",
+    "category": 0,
+    "price": 30680,
+    "spec": [
+      "256 ГБ",
+      "6.67″ AMOLED",
+      "Dimensity 8400-Ultra"
+    ],
+    "photo": "https://assets.shpresa.al/shop/2025/02/8becf4a6-cel2060-b-5.jpg",
+    "source": "https://shpresa.al/product/xiaomi-poco-x7-pro/",
+    "offer": "https://imagnate.ru/product/poco-x7-pro-256-gb-green"
+  },
+  {
+    "id": 5,
+    "name": "Nothing Phone (3a)",
+    "category": 0,
+    "price": 31990,
+    "spec": [
+      "128 ГБ",
+      "6.77″ AMOLED",
+      "Snapdragon 7s Gen 3"
+    ],
+    "photo": "https://mobileplanet.ua/uploads/product/2025-3-14/nothing-phone-3a-8-128gb-white-3386631.webp",
+    "source": "https://mobileplanet.ua/ua/nothing-phone-3a-12-256gb-white-338661?srsltid=AfmBOoqo87lrcsZvbu0AkRk5lKRiImD9HDcYho32_bJzV8NM9AQylMSn",
+    "offer": "https://www.luxurysaratov.ru/catalog/nothing/smartfony-nothing/nothing-phone-3a/smartfon-nothing-phone-3a-8-128gb-chernyy-black-new/"
+  },
+  {
+    "id": 6,
+    "name": "iPad Air 11 M2",
+    "category": 1,
+    "price": 49890,
+    "spec": [
+      "128 ГБ",
+      "11″ Liquid Retina",
+      "М2"
+    ],
+    "photo": "https://zayoom.com/cdn/shop/files/IPADE-APPLE3.jpg?v=1758009198&width=1214",
+    "source": "https://zayoom.com/products/apple-ipad-air-11-inch-6th-2024-wifi-128gb-starlight",
+    "offer": "https://banana-store.ru/apple/apple-ipad/apple-ipad-air-11-2024/"
+  },
+  {
+    "id": 7,
+    "name": "Xiaomi Pad 7",
+    "category": 1,
+    "price": 43999,
+    "spec": [
+      "128 ГБ",
+      "11.2″ IPS",
+      "Snapdragon 7+ Gen 3"
+    ],
+    "photo": "https://images4.joy-sourcing.com/product/s1248x1248_jfsintlpro-000-product/t1/4294967296/5308416/610987106161338/139497/69a1270dEad4a3884/42b10752b5083d5e.jpg%21q70.webp",
+    "source": "https://www.joybuy.nl/dp/xiaomi-pad-7-11-inch-32k/10288696",
+    "offer": "https://www.dns-shop.ru/product/0c5e145decefd0a4/1116-planset-xiaomi-pad-7-wi-fi-128-gb-seryj/"
+  },
+  {
+    "id": 8,
+    "name": "Redmi Pad 2",
+    "category": 1,
+    "price": 25999,
+    "spec": [
+      "256 ГБ",
+      "11″ IPS",
+      "Helio G100-Ultra"
+    ],
+    "photo": "https://xiaomiireland.ie/cdn/shop/files/1031390XiaomiRedmiPad2256GBMintOEMSF.png?v=1752761395",
+    "source": "https://xiaomiireland.ie/products/xiaomi-redmi-pad-2?srsltid=AfmBOooZeJJjfe0YLm4CsITxcHNSyU40sQMNrPuwyVpgm5g_OlxnaPpZ",
+    "offer": "https://www.dns-shop.ru/product/6b6bbfed37a5d0a4/11-planset-xiaomi-redmi-pad-2-wi-fi-256-gb-seryj/"
+  },
+  {
+    "id": 9,
+    "name": "iPad A16",
+    "category": 1,
+    "price": 49990,
+    "spec": [
+      "128 ГБ",
+      "11″ Liquid Retina",
+      "A16"
+    ],
+    "photo": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-11inch-11th-gen-wifi-blue-202512?.v=YWtDZmdaY3QyRC90TnNIaC9CQVNBMnRGY2hGV2RCOGNkRzVDeVViYXhpSnBSTFF4OHFHU2FPUUdGM3dnVy9RdldxbXl6Zkx0ZHM3QWNqMHpCbjNibkw2TGhYaGhMVkJpQ2RGWWVURTZNbXo5bG9NZXJscEIzR3BkYnl1clVEdVg&fmt=jpeg&hei=1144&qlt=90&wid=1144",
+    "source": "https://www.apple.com/it/shop/product/fd4a4ty/a/iPad-A16-Wi%E2%80%91Fi-128GB-ricondizionato-Blu",
+    "offer": "https://re-store.ru/catalog/10211W128SLV/"
+  },
+  {
+    "id": 10,
+    "name": "AirPods Max",
+    "category": 2,
+    "price": 47990,
+    "spec": [
+      "USB-C",
+      "Полноразмерные",
+      "До 20 ч"
+    ],
+    "photo": "https://datavision.com/cdn/shop/products/333fe3b8-2dd9-4db8-94f0-6112a93c6917.jpg?v=1607479758",
+    "source": "https://datavision.com/products/apple-airpods-max-silver",
+    "offer": "https://re-store.ru/catalog/MWW53/"
+  },
+  {
+    "id": 11,
+    "name": "AirPods Pro 2",
+    "category": 2,
+    "price": 19990,
+    "spec": [
+      "USB-C",
+      "Внутриканальные",
+      "До 6 ч"
+    ],
+    "photo": "https://cdsassets.apple.com/live/SZLF0YNV/images/sp/111851_sp880-airpods-Pro-2nd-gen.png",
+    "source": "https://support.apple.com/en-tm/111851",
+    "offer": "https://iplatinum.ru/product/airpods/airpods-pro-2nd-gen-usb-c-white/airpods-pro-2nd-gen-magsafe-case-usb-c-white"
+  },
+  {
+    "id": 12,
+    "name": "Nothing Ear (a)",
+    "category": 2,
+    "price": 5590,
+    "spec": [
+      "Bluetooth 5.3",
+      "Внутриканальные",
+      "До 9.5 ч"
+    ],
+    "photo": "https://cdn.grupoelcorteingles.es/SGFM/dctm/MEDIA03/202404/03/00138545738361____2__1200x1200.jpg",
+    "source": "https://www.hipercor.es/electronica/A51196085-auriculares-true-wireless-nothing-ear-a-con-cancelacion-de-ruido-activa/",
+    "offer": "https://cyberizba.ru/product/naushniki/besprovodnye_naushniki/nothing/nothing_ear_a/nothing_ear_a_global_yellow/"
+  },
+  {
+    "id": 13,
+    "name": "Sony WH-1000XM5",
+    "category": 2,
+    "price": 18880,
+    "spec": [
+      "Bluetooth 5.2",
+      "Полноразмерные",
+      "До 30 ч с ANC"
+    ],
+    "photo": "https://www.sony.com/is/image/gwtprod/6145c1d32e6ac8e63a46c912dc33c5bb?fmt=png-alpha&hei=515&trf=trim&wid=515",
+    "source": "https://www.sony.de/store/product/wh1000xm5b.ce7/Kabellose-Kopfh%C3%B6rer-mit-Noise-Cancelling-WH-1000XM5",
+    "offer": "https://telemarket24.ru/products/besprovodnye_naushniki_sony_wh_1000xm5_black_chernyy.html"
+  },
+  {
+    "id": 14,
+    "name": "AMD Ryzen 7 5700X",
+    "category": 3,
+    "price": 14900,
+    "spec": [
+      "AM4",
+      "8 ядер",
+      "16 потоков"
+    ],
+    "photo": "https://iqq6kf0xmf.gjirafa.net/images/f44adcaa-304a-402b-a0c4-bf8dd238e70b/f44adcaa-304a-402b-a0c4-bf8dd238e70b.jpeg",
+    "source": "https://gjirafa50.com/procesor-amd-ryzen-7-5700x-tray",
+    "offer": "https://www.citilink.ru/product/processor-amd-ryzen-7-5700x-am4-oem-100-000000926-1901517/"
+  },
+  {
+    "id": 15,
+    "name": "AMD Ryzen 5 5600",
+    "category": 3,
+    "price": 10899,
+    "spec": [
+      "AM4",
+      "6 ядер",
+      "12 потоков"
+    ],
+    "photo": "https://cdn.visaovip.com/img/prod/processador-amd-ryzen-5-5600-socket-am4-35ghz-35mb/33057/607562.jpg",
+    "source": "https://www.visaovip.com/prod/cpu-amd/processador-amd-ryzen-5-5600-socket-am4-3-5ghz-35mb/33057/",
+    "offer": "https://www.dns-shop.ru/product/6d7a8c58afebed20/processor-amd-ryzen-5-5600-oem/?from=gmc"
+  },
+  {
+    "id": 16,
+    "name": "Intel Core i5-14600KF",
+    "category": 3,
+    "price": 22699,
+    "spec": [
+      "LGA1700",
+      "14 ядер",
+      "20 потоков"
+    ],
+    "photo": "https://www.visaovip.com/imagem/cpu-intel/processador-intel-core-i5-14600kf-socket-lga-1700-5-3ghz-24mb/2/597742.jpg?pfdrid_c=true",
+    "source": "https://www.visaovip.com/produto/cpu-intel/processador-intel-core-i5-14600kf-socket-lga-1700-5-3ghz-24mb/42013",
+    "offer": "https://www.dns-shop.ru/product/163592727233ed20/processor-intel-core-i5-14600kf-oem/"
+  },
+  {
+    "id": 17,
+    "name": "Intel Core i7-14700K",
+    "category": 3,
+    "price": 39879,
+    "spec": [
+      "LGA1700",
+      "20 ядер",
+      "28 потоков"
+    ],
+    "photo": "https://www.visaovip.com/imagem/cpu-intel/processador-intel-core-i7-14700k-socket-lga-1700-5-6ghz-33mb/2/598581.jpg?pfdrid_c=true",
+    "source": "https://www.visaovip.com/produto/cpu-intel/processador-intel-core-i7-14700k-socket-lga-1700-5-6ghz-33mb/41981",
+    "offer": "https://market.yandex.ru/category/i7-14700k"
+  },
+  {
+    "id": 18,
+    "name": "Яндекс Станция Мини 3",
+    "category": 4,
+    "price": 10990,
+    "spec": [
+      "Алиса",
+      "12 Вт",
+      "Wi-Fi"
+    ],
+    "photo": "https://api.technodom.kz/f3/api/v1/images/287630_1.jpg",
+    "source": "https://www.technodom.kz/p/umnaya-kolonka-yandeks-stanciya-mini-3-seryj-yndx-00027gry-287630",
+    "offer": "https://alice.yandex.ru/store/products/station-mini-3-100478"
+  },
+  {
+    "id": 19,
+    "name": "Яндекс Станция Лайт 2",
+    "category": 4,
+    "price": 6870,
+    "spec": [
+      "Алиса",
+      "6 Вт",
+      "Wi-Fi"
+    ],
+    "photo": "https://prod-cdn.prod.asbis.io/s3/cms/product/78/74/78745241f42d73e5da93b817df9c7442/251217130012314669.webp",
+    "source": "https://ispace.kz/product/yandex-station-lite-2-umnaia-kolonka-fioletovyi-yndx-00028vio",
+    "offer": "https://marketapp.integration.market.yandex.ru/card/umnaya-kolonka-yandeks-stantsiya-layt-2-6vt-s-alisoy-siniy-yndx-00026blu/103477151269"
+  },
+  {
+    "id": 20,
+    "name": "Яндекс Станция Миди",
+    "category": 4,
+    "price": 19668,
+    "spec": [
+      "Алиса",
+      "24 Вт",
+      "Zigbee"
+    ],
+    "photo": "https://assets.asaxiy.uz/product/main_image/desktop/68e3f1e13a6e4.webp",
+    "source": "https://asaxiy.uz/ru/product/umnaya-kolonka-yandeks-stanciya-midi-belyy",
+    "offer": "https://market.yandex.ru/card/umnaya-kolonka-yandeks-stantsiya-midi-s-alisoy-s-zigbee-24vt-seryy-yndx00054gry/103236351539"
+  },
+  {
+    "id": 21,
+    "name": "Apple HomePod mini",
+    "category": 4,
+    "price": 10990,
+    "spec": [
+      "Siri",
+      "Bluetooth 5.0",
+      "Wi-Fi"
+    ],
+    "photo": "https://www.staples.ca/cdn/shop/files/5b7446d56f7bb6972a251cc5ccfcea1f97c7450d_square2994512_1_1000x.jpg?v=1770358572",
+    "source": "https://www.staples.ca/products/2994512-en-apple-homepod-mini-white",
+    "offer": "https://voiceapp.ru/shop/apple-homepod-mini-siri"
+  }
+]
